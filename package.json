@@ -1,0 +1,26 @@
+{
+  "name": "gtm-think-tank",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev -H 0.0.0.0",
+    "build": "next build",
+    "start": "next start",
+    "ingest": "node --import tsx scripts/ingest-lenny-data.ts",
+    "verify:data": "node --import tsx scripts/verify-data.ts"
+  },
+  "dependencies": {
+    "next": "15.3.1",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "react-markdown": "10.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.3",
+    "@types/react": "19.0.10",
+    "@types/react-dom": "19.0.4",
+    "tsx": "4.19.4",
+    "typescript": "5.8.3"
+  }
+}

@@ -1,0 +1,9 @@
+.DS_Store
+.next/
+.pnpm-store/
+node_modules/
+*.tsbuildinfo
+data/processed/*.json
+lennys-newsletterpodcastdata-all/
+lennys-newsletterpodcast-data-paid-member-*.zip
+!.gitkeep

@@ -1,0 +1,303 @@
+{
+  "topics": [
+    {
+      "slug": "gtm-foundations",
+      "name": "GTM Foundations",
+      "group": "foundations",
+      "description": "Core GTM concepts that establish market understanding, customer choice, and initial motion design.",
+      "aliases": ["go-to-market", "gtm", "market segment", "route to market"],
+      "whyItMatters": "Strong GTM fundamentals keep teams from confusing channel tactics with real market strategy."
+    },
+    {
+      "slug": "positioning",
+      "name": "Positioning",
+      "group": "foundations",
+      "description": "How products frame their differentiated value for a specific audience and market context.",
+      "aliases": ["positioning", "market category", "sales narrative", "differentiat", "messaging"],
+      "whyItMatters": "Positioning determines whether buyers understand why the product matters before they ever try it."
+    },
+    {
+      "slug": "icp-segmentation",
+      "name": "ICP & Segmentation",
+      "group": "foundations",
+      "description": "Customer targeting, persona selection, and market segmentation choices.",
+      "aliases": ["ideal customer profile", "icp", "segmentation", "persona", "target customer", "buyer persona"],
+      "whyItMatters": "Teams that know who they serve can simplify product, sales, and marketing choices much faster."
+    },
+    {
+      "slug": "messaging",
+      "name": "Messaging",
+      "group": "foundations",
+      "description": "Narrative framing, articulation of value, and message-market fit.",
+      "aliases": ["messaging", "story", "narrative", "pitch", "communicat"],
+      "whyItMatters": "Clear messaging converts customer understanding into action across content, product, and sales."
+    },
+    {
+      "slug": "pricing",
+      "name": "Pricing",
+      "group": "foundations",
+      "description": "Pricing strategy, monetization choices, and willingness-to-pay decisions.",
+      "aliases": ["pricing", "monetize", "willingness to pay", "free to paid", "payback"],
+      "whyItMatters": "Pricing determines who buys, how sales scales, and whether growth becomes durable."
+    },
+    {
+      "slug": "analytics",
+      "name": "Analytics",
+      "group": "foundations",
+      "description": "Metrics, instrumentation, and analysis used to guide GTM and growth decisions.",
+      "aliases": ["analytics", "metric", "north star", "cohort", "correlation", "regression", "activation"],
+      "whyItMatters": "Good GTM judgment comes from repeated measurement, not intuition alone."
+    },
+    {
+      "slug": "growth-loops",
+      "name": "Growth Loops",
+      "group": "foundations",
+      "description": "Compounding growth mechanics, loops, virality, and acquisition-retention feedback.",
+      "aliases": ["growth loop", "flywheel", "virality", "viral", "referrals", "distribution"],
+      "whyItMatters": "Growth loops explain how acquisition and retention reinforce each other over time."
+    },
+    {
+      "slug": "retention",
+      "name": "Retention",
+      "group": "foundations",
+      "description": "Habit formation, value realization, and customer stickiness over time.",
+      "aliases": ["retention", "churn", "renewal", "time to value", "logo retention", "nrr"],
+      "whyItMatters": "GTM breaks if customers do not stay long enough to realize value."
+    },
+    {
+      "slug": "founder-led-growth",
+      "name": "Founder-Led Growth",
+      "group": "motions",
+      "description": "Early GTM led directly by founders through direct selling, storytelling, and customer discovery.",
+      "aliases": ["founder-led", "founder led", "founding sales", "founder-led sales"],
+      "whyItMatters": "Founder-led GTM is usually the fastest path to learning what actually resonates before scaling a team."
+    },
+    {
+      "slug": "product-led-growth",
+      "name": "Product-Led Growth",
+      "group": "motions",
+      "description": "Self-serve adoption and expansion driven by product experience.",
+      "aliases": ["product-led", "product led", "plg", "self-serve", "freemium", "trial"],
+      "whyItMatters": "PLG changes acquisition, activation, and expansion economics by letting the product carry more of the motion."
+    },
+    {
+      "slug": "sales-led-growth",
+      "name": "Sales-Led Growth",
+      "group": "motions",
+      "description": "Pipeline and revenue generation driven primarily by sales effort and buyer orchestration.",
+      "aliases": ["sales-led", "sales led", "outbound sales", "sales motion", "sales team"],
+      "whyItMatters": "Sales-led motions matter when the deal requires education, coordination, or executive buy-in."
+    },
+    {
+      "slug": "sales-assist",
+      "name": "Sales Assist",
+      "group": "motions",
+      "description": "Hybrid motion where sales supports deals that originate through product or marketing.",
+      "aliases": ["sales assist", "sales-assisted", "sales assisted", "layering sales"],
+      "whyItMatters": "Sales assist is the bridge between pure self-serve growth and full enterprise selling."
+    },
+    {
+      "slug": "bottom-up-gtm",
+      "name": "Bottom-Up GTM",
+      "group": "motions",
+      "description": "Adoption starts with end users or teams and expands inside the organization.",
+      "aliases": ["bottom-up", "bottom up", "team adoption", "self-organization"],
+      "whyItMatters": "Bottom-up GTM shapes how products earn organic trust before budget holders get involved."
+    },
+    {
+      "slug": "top-down-gtm",
+      "name": "Top-Down GTM",
+      "group": "motions",
+      "description": "Sales or GTM motion begins with executives, budget owners, or centralized decision-makers.",
+      "aliases": ["top-down", "top down", "exec", "vp of", "head of", "decision maker"],
+      "whyItMatters": "Top-down motions matter when rollout, compliance, or high ACV requires executive alignment."
+    },
+    {
+      "slug": "upmarket-expansion",
+      "name": "Upmarket Expansion",
+      "group": "motions",
+      "description": "Moving from smaller customers to larger companies and more complex deals.",
+      "aliases": ["upmarket", "mid-market", "mid market", "enterprise", "larger accounts"],
+      "whyItMatters": "Going upmarket usually changes product packaging, sales process, and organizational design."
+    },
+    {
+      "slug": "enterprise-gtm",
+      "name": "Enterprise GTM",
+      "group": "motions",
+      "description": "Selling to large organizations with complex stakeholders and longer sales cycles.",
+      "aliases": ["enterprise", "procurement", "security review", "governance", "compliance"],
+      "whyItMatters": "Enterprise GTM introduces multi-stakeholder buying and demands much tighter sales execution."
+    },
+    {
+      "slug": "b2b-sales",
+      "name": "B2B Sales",
+      "group": "functions",
+      "description": "Pipeline creation, selling process, and expansion within B2B contexts.",
+      "aliases": ["b2b sales", "sales process", "close deals", "pipeline", "account executive", "sales rep"],
+      "whyItMatters": "B2B sales is where market understanding becomes repeated revenue, not just product excitement."
+    },
+    {
+      "slug": "marketing",
+      "name": "Marketing",
+      "group": "functions",
+      "description": "Demand creation, positioning distribution, and awareness-building activity.",
+      "aliases": ["marketing", "content marketing", "seo", "campaign", "demand gen", "brand"],
+      "whyItMatters": "Marketing creates the surface area where good positioning can actually compound."
+    },
+    {
+      "slug": "product-marketing",
+      "name": "Product Marketing",
+      "group": "functions",
+      "description": "Bridging product understanding to GTM narratives, launches, and sales readiness.",
+      "aliases": ["product marketing", "go-to-market team", "launch", "enablement", "sales narrative"],
+      "whyItMatters": "Product marketing translates product truth into adoption and revenue."
+    },
+    {
+      "slug": "customer-success",
+      "name": "Customer Success",
+      "group": "functions",
+      "description": "Retention, onboarding, expansion, and post-sale customer value realization.",
+      "aliases": ["customer success", "renewal", "onboarding", "adoption", "expansion"],
+      "whyItMatters": "Post-sale execution is what turns a signed customer into durable GTM proof."
+    },
+    {
+      "slug": "marketplace-gtm",
+      "name": "Marketplace GTM",
+      "group": "motions",
+      "description": "Supply-demand matching, liquidity, and marketplace-specific growth and trust mechanics.",
+      "aliases": ["marketplace", "supply", "demand", "liquidity", "chicken and egg"],
+      "whyItMatters": "Marketplace GTM has distinct acquisition and retention mechanics because both sides must grow together."
+    }
+  ],
+  "learningPaths": [
+    {
+      "slug": "gtm-foundations",
+      "title": "GTM Foundations",
+      "audience": "GTM learners",
+      "level": "beginner",
+      "goal": "Build a practical base in positioning, ICP, metrics, pricing, and the core language of modern GTM.",
+      "modules": [
+        {
+          "slug": "start-with-the-market",
+          "title": "Start With The Market",
+          "objective": "Understand PMF, market choice, and why GTM starts with pain and segment selection.",
+          "topicSlugs": ["gtm-foundations", "icp-segmentation"],
+          "sourceSlugs": ["newsletter--a-guide-for-finding-product-market-fit-in-b2b", "newsletter--how-to-identify-your-ideal-customer-profile-icp", "newsletter--how-to-know-if-youve-got-product-market-fit"]
+        },
+        {
+          "slug": "nail-the-story",
+          "title": "Nail The Story",
+          "objective": "Learn how positioning and messaging shape sales, marketing, and product alignment.",
+          "topicSlugs": ["positioning", "messaging", "product-marketing"],
+          "sourceSlugs": ["podcast--april-dunford", "newsletter--positioning", "newsletter--how-to-build-a-killer-sales-pitch"]
+        },
+        {
+          "slug": "measure-what-matters",
+          "title": "Measure What Matters",
+          "objective": "Build a mental model for activation, retention, and north-star metrics.",
+          "topicSlugs": ["analytics", "retention", "growth-loops"],
+          "sourceSlugs": ["newsletter--choosing-your-north-star-metric", "newsletter--how-to-determine-your-activation-metric", "newsletter--how-to-measure-cohort-retention"]
+        }
+      ]
+    },
+    {
+      "slug": "b2b-sales-and-motion",
+      "title": "B2B Sales & Sales Motion",
+      "audience": "Founders & operators",
+      "level": "intermediate",
+      "goal": "Understand how B2B companies choose motions, layer on sales, and move upmarket.",
+      "modules": [
+        {
+          "slug": "choose-your-motion",
+          "title": "Choose Your Motion",
+          "objective": "Compare product-led, sales-led, bottom-up, and top-down motions in B2B SaaS.",
+          "topicSlugs": ["b2b-sales", "product-led-growth", "sales-led-growth", "bottom-up-gtm", "top-down-gtm"],
+          "sourceSlugs": ["newsletter--gtm-motions-of-30-b2b-saas-companies", "newsletter--five-steps-to-starting-your-product-led-growth-motion", "newsletter--five-steps-to-starting-your-product-led-growth-motion-part-2"]
+        },
+        {
+          "slug": "sell-the-first-customers",
+          "title": "Sell The First Customers",
+          "objective": "Learn how early founders validate demand and win their first B2B accounts.",
+          "topicSlugs": ["founder-led-growth", "b2b-sales", "icp-segmentation"],
+          "sourceSlugs": ["newsletter--how-to-find-and-win-your-first-10-b2b-customers", "newsletter--how-todays-fastest-growing-b2b-businesses-found-their-first-ten-customers", "newsletter--how-to-validate-your-b2b-startup-idea"]
+        },
+        {
+          "slug": "move-upmarket",
+          "title": "Move Upmarket",
+          "objective": "See how companies add sales assist, enterprise discipline, and expansion economics.",
+          "topicSlugs": ["sales-assist", "upmarket-expansion", "enterprise-gtm"],
+          "sourceSlugs": ["newsletter--the-transition-layering-sales-onto-a-bottom-up-self-serve-product", "newsletter--scaling-your-b2b-growth-engine", "newsletter--the-most-important-bottom-up-saas-metrics-to-track"]
+        }
+      ]
+    },
+    {
+      "slug": "founder-led-growth",
+      "title": "Founder-Led Growth",
+      "audience": "Founders & operators",
+      "level": "intermediate",
+      "goal": "Learn how founders drive early GTM through customer discovery, sales, and market choice before building a team.",
+      "modules": [
+        {
+          "slug": "own-the-early-motion",
+          "title": "Own The Early Motion",
+          "objective": "Understand why founders usually need to own early sales and market learning directly.",
+          "topicSlugs": ["founder-led-growth", "b2b-sales"],
+          "sourceSlugs": ["newsletter--hiring-your-early-team", "newsletter--when-to-hire-your-first-product-manager", "podcast--brian-halligan"]
+        },
+        {
+          "slug": "shape-demand-and-distribution",
+          "title": "Shape Demand And Distribution",
+          "objective": "Study founder-driven positioning, distribution choices, and early demand creation.",
+          "topicSlugs": ["founder-led-growth", "messaging", "marketing"],
+          "sourceSlugs": ["newsletter--finding-your-distribution-advantage", "newsletter--content-driven-growth", "newsletter--generating-buzz"]
+        }
+      ]
+    },
+    {
+      "slug": "positioning-and-icp",
+      "title": "Positioning, ICP & Segmentation",
+      "audience": "Mixed audience",
+      "level": "intermediate",
+      "goal": "Develop the judgment to define who you serve, what alternatives you beat, and how to tell that story clearly.",
+      "modules": [
+        {
+          "slug": "define-the-buyer",
+          "title": "Define The Buyer",
+          "objective": "Clarify ICP, customer pain, and the most promising segment to start with.",
+          "topicSlugs": ["icp-segmentation", "b2b-sales"],
+          "sourceSlugs": ["newsletter--how-to-identify-your-ideal-customer-profile-icp", "newsletter--how-the-most-successful-b2b-startups-came-up-with-their-original-idea", "newsletter--a-guide-for-finding-product-market-fit-in-b2b"]
+        },
+        {
+          "slug": "position-for-pull",
+          "title": "Position For Pull",
+          "objective": "Study clear positioning and how it affects the entire pipeline.",
+          "topicSlugs": ["positioning", "messaging", "product-marketing"],
+          "sourceSlugs": ["podcast--april-dunford", "newsletter--positioning", "podcast--gia-laudi"]
+        }
+      ]
+    },
+    {
+      "slug": "growth-loops-plg-and-expansion",
+      "title": "Growth Loops, PLG & Expansion",
+      "audience": "GTM learners",
+      "level": "advanced",
+      "goal": "See how product, growth, and sales work together once the initial motion starts compounding.",
+      "modules": [
+        {
+          "slug": "compounding-growth",
+          "title": "Compounding Growth",
+          "objective": "Learn how loops, referrals, and product-led mechanics create compounding growth.",
+          "topicSlugs": ["growth-loops", "product-led-growth", "marketing"],
+          "sourceSlugs": ["newsletter--magical-growth-loops", "newsletter--flywheels-flywheels-flywheels", "newsletter--building-a-referrals-program"]
+        },
+        {
+          "slug": "expand-with-discipline",
+          "title": "Expand With Discipline",
+          "objective": "Understand how better retention, pricing, and sales-assist turn usage into revenue expansion.",
+          "topicSlugs": ["retention", "pricing", "sales-assist"],
+          "sourceSlugs": ["newsletter--freemium-vs-trial", "newsletter--pricing-your-saas-product", "podcast--patrick-campbell"]
+        }
+      ]
+    }
+  ]
+}
